@@ -118,7 +118,6 @@ SpyderX / DisplayCAL Argyll USB 驱动安装与修复工具 - Wiki
 - 脚本不改变系统驱动签名策略，不启用 testsigning，不关闭 Secure Boot。
 - 免责声明（摘自 README）：本脚本仅供学习和研究使用，不保证适用于所有环境和场景；运行前请自行备份重要数据，因使用本脚本造成的任何损失，作者概不负责；请勿用于商业用途或非法目的。
 - 许可：MIT License，Copyright (c) 2026 KiVAOBLAK。
-（内容由AI生成，仅供参考）
 
 
 SpyderX / DisplayCAL Argyll USB Driver Installer and Repair Tool - Wiki (English)
